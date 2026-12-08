@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Business Prachar AI | AI posts, review replies and local SEO for Google
+      Business Profile
+    </title>
+    <meta
+      name="description"
+      content="Business Prachar AI is an Android app for local businesses: create AI posts, publish to Google Business Profile, Facebook and Instagram, reply to reviews and track local rankings."
+    />
+    <meta name="theme-color" content="#102A56" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Business Prachar AI" />
+    <meta
+      property="og:description"
+      content="AI posts, review replies, keywords and local rank tracking for your Google Business Profile, in one Android app."
+    />
+    <meta property="og:image" content="assets/logo.png" />
+    <link
+      rel="icon"
+      href="assets/favicon-32.png"
+      sizes="32x32"
+      type="image/png"
+    />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="assets/fonts/poppins-400.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/poppins-700.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Icon set: used with <svg><use href="#i-name"/></svg> -->
+    <svg hidden xmlns="http://www.w3.org/2000/svg">
+      <symbol id="i-spark" viewBox="0 0 24 24">
+        <path
+          d="M12 3l1.8 4.9L19 9.7l-5.2 1.8L12 16.4l-1.8-4.9L5 9.7l5.2-1.8z"
+        />
+        <path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" />
+      </symbol>
+      <symbol id="i-send" viewBox="0 0 24 24">
+        <path d="M22 2L11 13" />
+        <path d="M22 2l-7 20-4-9-9-4z" />
+      </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path
+          d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+        />
+        <path d="M8 9h8M8 13h5" />
+      </symbol>
+      <symbol id="i-key" viewBox="0 0 24 24">
+        <circle cx="8" cy="15" r="4" />
+        <path d="M10.8 12.2L20 3M17 6l3 3M15 8l2 2" />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" />
+        <circle cx="12" cy="10" r="2.5" />
+      </symbol>
+      <symbol id="i-store" viewBox="0 0 24 24">
+        <path d="M3 9l1.5-5h15L21 9" />
+        <path d="M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z" />
+        <path d="M5 13v8h14v-8M10 21v-5h4v5" />
+      </symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24">
+        <path d="M3 3v18h18" />
+        <path d="M8 16v-4M13 16V8M18 16v-7" />
+      </symbol>
+      <symbol id="i-link" viewBox="0 0 24 24">
+        <path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" />
+        <path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="M20 6L9 17l-5-5" />
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+        <path d="M9 12l2 2 4-4" />
+      </symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24">
+        <rect x="4" y="11" width="16" height="10" rx="2" />
+        <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24">
+        <path d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15" />
+      </symbol>
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <path d="M5 3l14 9-14 9z" />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M3 6h18M3 12h18M3 18h18" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="M18 6L6 18M6 6l12 12" />
+      </symbol>
+      <symbol id="i-left" viewBox="0 0 24 24">
+        <path d="M15 18l-6-6 6-6" />
+      </symbol>
+      <symbol id="i-right" viewBox="0 0 24 24">
+        <path d="M9 18l6-6-6-6" />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="M3 7l9 6 9-6" />
+      </symbol>
+      <symbol id="i-cup" viewBox="0 0 24 24">
+        <path d="M4 8h13v5a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z" />
+        <path d="M17 9h1.5a2.5 2.5 0 0 1 0 5H17M8 2v3M12 2v3" />
+      </symbol>
+      <symbol id="i-plate" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8" />
+        <circle cx="12" cy="12" r="4" />
+      </symbol>
+      <symbol id="i-scissors" viewBox="0 0 24 24">
+        <circle cx="6" cy="6" r="3" />
+        <circle cx="6" cy="18" r="3" />
+        <path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12" />
+      </symbol>
+      <symbol id="i-health" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="3" />
+        <path d="M12 8v8M8 12h8" />
+      </symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24">
+        <path d="M5 8h14l-1 13H6z" />
+        <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+      </symbol>
+      <symbol id="i-gym" viewBox="0 0 24 24">
+        <path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12" />
+      </symbol>
+      <symbol id="i-book" viewBox="0 0 24 24">
+        <path d="M4 5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z" />
+        <path d="M4 19V5M8 7h8" />
+      </symbol>
+      <symbol id="i-share" viewBox="0 0 24 24">
+        <circle cx="18" cy="5" r="3" />
+        <circle cx="6" cy="12" r="3" />
+        <circle cx="18" cy="19" r="3" />
+        <path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4" />
+      </symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="17" rx="2" />
+        <path d="M3 9h18M8 2v4M16 2v4" />
+      </symbol>
+      <symbol id="i-image" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="2" />
+        <circle cx="9" cy="9" r="2" />
+        <path d="M21 15l-5-5L5 21" />
+      </symbol>
+      <symbol id="i-toggle" viewBox="0 0 24 24">
+        <rect x="2" y="7" width="20" height="10" rx="5" />
+        <circle cx="16" cy="12" r="2.5" />
+      </symbol>
+    </svg>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="#top" aria-label="Business Prachar AI home">
+          <img src="assets/logo-192.webp" width="40" height="40" alt="" />
+          <span>Business Prachar AI</span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open menu"
+          data-menu-toggle
+        >
+          <svg aria-hidden="true"><use href="#i-menu" /></svg>
+        </button>
+        <nav id="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#social-media">Social Media</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#screenshots">Screenshots</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+          <a class="btn" href="#download">Download App</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="container">
+          <div>
+            <p class="eyebrow">For local businesses in India</p>
+            <h1>Grow your business on Google with AI</h1>
+            <p>
+              Create posts, reply to reviews and track your local ranking for
+              Google Business Profile, Facebook and Instagram. All from one
+              Android app.
+            </p>
+            <div class="actions">
+              <a class="btn" href="#download" data-play-link>
+                <svg aria-hidden="true"><use href="#i-play" /></svg>
+                <span>Coming soon on Google Play</span>
+              </a>
+              <a class="btn btn-outline" href="#how-it-works"
+                >See how it works</a
+              >
+            </div>
+            <ul>
+              <li>
+                <svg aria-hidden="true"><use href="#i-check" /></svg>Free plan
+                to start
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-check" /></svg>You approve
+                every post
+              </li>
+            </ul>
+          </div>
+          <figure class="phone">
+            <img
+              src="assets/screenshots/home-dashboard.jpg"
+              width="1080"
+              height="2400"
+              fetchpriority="high"
+              alt="Business Prachar AI home screen with the visibility score and Google views, leads and calls"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="problems" aria-labelledby="problems-title">
+        <div class="container">
+          <header>
+            <h2 id="problems-title">
+              Running a shop leaves little time for Google
+            </h2>
+            <p>
+              Business Prachar AI takes care of the daily online work, so you
+              can focus on customers.
+            </p>
+          </header>
+          <div class="grid">
+            <article>
+              <h3>No time to post regularly</h3>
+              <p>
+                Upload one photo. AI writes the caption, keywords and hashtags,
+                and places your photo in a ready template.
+              </p>
+            </article>
+            <article>
+              <h3>Reviews wait days for a reply</h3>
+              <p>
+                Get a polite reply draft for each Google review in seconds. Edit
+                it if you like, then post.
+              </p>
+            </article>
+            <article>
+              <h3>Not sure what customers search for</h3>
+              <p>
+                See keyword ideas for your business and city, and the real
+                search terms that brought people to you.
+              </p>
+            </article>
+            <article>
+              <h3>No idea where you rank nearby</h3>
+              <p>
+                Check your position in Google results at points around your
+                location, for the keywords you choose.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="features" aria-labelledby="features-title">
+        <div class="container">
+          <header>
+            <p class="eyebrow">Features</p>
+            <h2 id="features-title">
+              Everything your Google profile needs, in one app
+            </h2>
+          </header>
+          <div class="grid">
+            <article>
+              <svg aria-hidden="true"><use href="#i-spark" /></svg>
+              <h3>AI Posts</h3>
+              <p>
+                Use your own product photo in a template, or let AI design the
+                poster. Captions, keywords and hashtags are written in English
+                for you.
+              </p>
+            </article>
+            <article>
+              <svg aria-hidden="true"><use href="#i-send" /></svg>
+              <h3>Auto Publishing</h3>
+              <p>
+                Publish now or schedule for later on Google Business Profile,
+                Facebook and Instagram. A calendar shows every planned post.
+              </p>
+            </article>
+            <article>
+              <svg aria-hidden="true"><use href="#i-chat" /></svg>
+              <h3>AI Review Replies</h3>
+              <p>
+                Load your Google reviews and get a reply draft with your own
+                signature. You check it before it is posted.
+              </p>
+            </article>
+            <article>
+              <svg aria-hidden="true"><use href="#i-key" /></svg>
+              <h3>SEO Keywords</h3>
+              <p>
+                Keyword ideas for your category and area, plus the Google search
+                terms customers used to find your profile.
+              </p>
+            </article>
+            <article>
+              <svg aria-hidden="true"><use href="#i-pin" /></svg>
+              <h3>Local Rank Tracking</h3>
+              <p>
+                See where you appear in Google results on a 3×3 or 5×5 map grid
+                around your business.
+              </p>
+            </article>
+            <article>
+              <svg aria-hidden="true"><use href="#i-store" /></svg>
+              <h3>Google Business Profile Management</h3>
+              <p>
+                Edit your description (with an AI rewrite), opening hours,
+                highlights and links, photos, cover photo and food menu.
+              </p>
+            </article>
+            <article>
+              <svg aria-hidden="true"><use href="#i-chart" /></svg>
+              <h3>Reports</h3>
+              <p>
+                Views on Google Search and Maps, calls, website clicks and
+                direction requests, with a log of AI review replies.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="social" id="social-media" aria-labelledby="social-title">
+        <div class="container">
+          <header>
+            <p class="eyebrow">Social media</p>
+            <h2 id="social-title">
+              Post to Google, Facebook and Instagram together
+            </h2>
+            <p>
+              Connect your Facebook Page and Instagram account once. Then every
+              AI post can go to all three, now or on a schedule.
+            </p>
+          </header>
+          <div>
+            <ul>
+              <li>
+                <svg aria-hidden="true"><use href="#i-link" /></svg>
+                <div>
+                  <h3>Connect in a few taps</h3>
+                  <p>
+                    Link a Facebook Page and an Instagram business or creator
+                    account for each business. Disconnect anytime.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-share" /></svg>
+                <div>
+                  <h3>One post, three platforms</h3>
+                  <p>
+                    Choose Google, Facebook, Instagram or all of them. The same
+                    poster and caption go to each one.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-calendar" /></svg>
+                <div>
+                  <h3>Schedule and track</h3>
+                  <p>
+                    Pick a date and time. The post calendar shows what was
+                    posted and where.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-image" /></svg>
+                <div>
+                  <h3>Right size for Instagram</h3>
+                  <p>
+                    If a poster does not fit Instagram's rules, the app makes a
+                    copy that does.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-toggle" /></svg>
+                <div>
+                  <h3>Your choice per business</h3>
+                  <p>
+                    Turn Facebook or Instagram on or off for each business in
+                    Preferences.
+                  </p>
+                </div>
+              </li>
+            </ul>
+            <div>
+              <figure class="phone">
+                <img
+                  src="assets/screenshots/social-connect.jpg"
+                  width="1080"
+                  height="2400"
+                  loading="lazy"
+                  alt="Social Connect screen with Google Business Profile, Facebook Page and Instagram connected"
+                />
+              </figure>
+              <figure class="phone">
+                <img
+                  src="assets/screenshots/post-calendar.jpg"
+                  width="1080"
+                  height="2400"
+                  loading="lazy"
+                  alt="Post calendar with a post marked Posted to Google, Facebook and Instagram"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="steps" id="how-it-works" aria-labelledby="steps-title">
+        <div class="container">
+          <header>
+            <p class="eyebrow">How it works</p>
+            <h2 id="steps-title">
+              From photo to published post in three steps
+            </h2>
+          </header>
+          <ol>
+            <li>
+              <h3>Connect your Google profile</h3>
+              <p>
+                Sign in with your phone number. Then connect Google through
+                Google's own sign-in screen and choose your business.
+              </p>
+              <figure class="phone">
+                <img
+                  src="assets/screenshots/connect-google.jpg"
+                  width="1080"
+                  height="2400"
+                  loading="lazy"
+                  alt="Your businesses list from Google with one business selected and the Google account connected"
+                />
+              </figure>
+            </li>
+            <li>
+              <h3>Create AI content</h3>
+              <p>
+                Add a product photo, a title and an optional description. Pick a
+                template and AI writes the post text.
+              </p>
+              <figure class="phone">
+                <img
+                  src="assets/screenshots/create-post.jpg"
+                  width="1080"
+                  height="2400"
+                  loading="lazy"
+                  alt="Create AI post, step 1: product photo, title, description and price fields"
+                />
+              </figure>
+            </li>
+            <li>
+              <h3>Review and publish</h3>
+              <p>
+                Check the poster and caption and edit if needed. Publish now or
+                pick a date and time.
+              </p>
+              <figure class="phone">
+                <img
+                  src="assets/screenshots/approve-post.jpg"
+                  width="1080"
+                  height="2400"
+                  loading="lazy"
+                  alt="Post preview with the branded poster, caption, hashtags and Edit and Publish buttons"
+                />
+              </figure>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="screens" id="screenshots" aria-labelledby="screens-title">
+        <div class="container">
+          <header>
+            <p class="eyebrow">App screenshots</p>
+            <h2 id="screens-title">See the app</h2>
+            <p>Swipe to browse. Tap the middle screen to view it larger.</p>
+          </header>
+          <div
+            class="slider"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="App screenshots"
+            data-slider
+          >
+            <ul data-slider-track>
+              <li>
+                <button type="button" data-lightbox>
+                  <figure class="phone">
+                    <img
+                      src="assets/screenshots/home-dashboard.jpg"
+                      width="1080"
+                      height="2400"
+                      loading="lazy"
+                      alt="Home dashboard with the visibility score and Google views, leads and calls"
+                    />
+                  </figure>
+                </button>
+                <h3>Home Dashboard</h3>
+              </li>
+              <li>
+                <button type="button" data-lightbox>
+                  <figure class="phone">
+                    <img
+                      src="assets/screenshots/template-library.jpg"
+                      width="1080"
+                      height="2400"
+                      loading="lazy"
+                      alt="Create AI post, step 2: recommended and more poster templates"
+                    />
+                  </figure>
+                </button>
+                <h3>AI Posts</h3>
+              </li>
+              <li>
+                <button type="button" data-lightbox>
+                  <figure class="phone">
+                    <img
+                      src="assets/screenshots/reviews.jpg"
+                      width="1080"
+                      height="2400"
+                      loading="lazy"
+                      alt="Reviews screen with the Google rating, a review and the reply posted on Google"
+                    />
+                  </figure>
+                </button>
+                <h3>Reviews</h3>
+              </li>
+              <li>
+                <button type="button" data-lightbox>
+                  <figure class="phone">
+                    <img
+                      src="assets/screenshots/seo-keywords.jpg"
+                      width="1080"
+                      height="2400"
+                      loading="lazy"
+                      alt="Keywords screen with tracked keywords, average Maps rank and AI keyword ideas"
+                    />
+                  </figure>
+                </button>
+                <h3>SEO Keywords</h3>
+              </li>
+              <li>
+                <button type="button" data-lightbox>
+                  <figure class="phone">
+                    <img
+                      src="assets/screenshots/reports.jpg"
+                      width="1080"
+                      height="2400"
+                      loading="lazy"
+                      alt="Reports screen with profile views, search interactions, calls and direction requests"
+                    />
+                  </figure>
+                </button>
+                <h3>Reports</h3>
+              </li>
+            </ul>
+            <div class="slider-controls">
+              <button
+                type="button"
+                aria-label="Previous screen"
+                data-slider-prev
+              >
+                <svg aria-hidden="true"><use href="#i-left" /></svg>
+              </button>
+              <div
+                role="group"
+                aria-label="Choose a screen"
+                data-slider-dots
+              ></div>
+              <button type="button" aria-label="Next screen" data-slider-next>
+                <svg aria-hidden="true"><use href="#i-right" /></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="audience" aria-labelledby="audience-title">
+        <div class="container">
+          <header>
+            <p class="eyebrow">Who it is for</p>
+            <h2 id="audience-title">
+              Built for local businesses with a Google profile
+            </h2>
+          </header>
+          <div data-marquee>
+            <ul>
+              <li>
+                <svg aria-hidden="true"><use href="#i-plate" /></svg>Restaurants
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-cup" /></svg>Cafes
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-scissors" /></svg>Salons
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-health" /></svg>Clinics
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-bag" /></svg>Retail Shops
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-gym" /></svg>Gyms
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-book" /></svg>Coaching
+                Institutes
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+        <div class="container">
+          <header>
+            <p class="eyebrow">Pricing</p>
+            <h2 id="pricing-title">Start free, upgrade when you grow</h2>
+            <p>
+              Prices in Indian Rupees. Yearly plans: pay for 10 months, get 12.
+            </p>
+          </header>
+          <div class="grid">
+            <article>
+              <h3>Free</h3>
+              <p><strong>₹0</strong></p>
+              <ul>
+                <li>
+                  <svg aria-hidden="true"><use href="#i-check" /></svg>1
+                  business
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="#i-check" /></svg>5 AI
+                  posts in total
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="#i-check" /></svg>5 AI
+                  review replies in total
+                </li>
+              </ul>
+              <a class="btn btn-outline" href="#download">Start free</a>
+            </article>
+            <article class="featured">
+              <p class="tag">Most popular</p>
+              <h3>Single Business</h3>
+              <p><s>₹1,499</s> <strong>₹1,199</strong> / month</p>
+              <p>or ₹11,990 / year</p>
+              <ul>
+                <li>
+                  <svg aria-hidden="true"><use href="#i-check" /></svg>1
+                  business
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="#i-check" /></svg>30 AI
+                  posts every month
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="#i-check" /></svg>100 AI
+                  review replies every month
+                </li>
+              </ul>
+              <a class="btn" href="#contact">Ask about this plan</a>
+            </article>
+            <article>
+              <h3>Two Businesses</h3>
+              <p><s>₹2,998</s> <strong>₹2,398</strong> / month</p>
+              <p>or ₹23,980 / year</p>
+              <ul>
+                <li>
+                  <svg aria-hidden="true"><use href="#i-check" /></svg>2
+                  businesses
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="#i-check" /></svg>60 AI
+                  posts every month
+                </li>
+                <li>
+                  <svg aria-hidden="true"><use href="#i-check" /></svg>200 AI
+                  review replies every month
+                </li>
+              </ul>
+              <a class="btn btn-outline" href="#contact">Ask about this plan</a>
+            </article>
+          </div>
+          <p class="note">
+            Online payment in the app is coming soon. Paid plan limits reset
+            every billing month; Free plan limits do not reset.
+          </p>
+        </div>
+      </section>
+
+      <section class="trust" aria-labelledby="trust-title">
+        <div class="container">
+          <header>
+            <p class="eyebrow">Trust and security</p>
+            <h2 id="trust-title">Your business, your control</h2>
+          </header>
+          <div class="grid">
+            <article>
+              <svg aria-hidden="true"><use href="#i-check" /></svg>
+              <h3>You approve every post</h3>
+              <p>
+                Nothing is published until you approve it. You can edit or
+                reject any AI draft.
+              </p>
+            </article>
+            <article>
+              <svg aria-hidden="true"><use href="#i-link" /></svg>
+              <h3>Google's own sign-in</h3>
+              <p>
+                You connect Google on Google's screen. We never see your Google
+                password, and you can remove access from your Google Account at
+                any time.
+              </p>
+            </article>
+            <article>
+              <svg aria-hidden="true"><use href="#i-lock" /></svg>
+              <h3>Private by default</h3>
+              <p>
+                Connection keys are stored encrypted, and your photos are kept
+                in private storage linked to your account.
+              </p>
+            </article>
+            <article>
+              <svg aria-hidden="true"><use href="#i-trash" /></svg>
+              <h3>Delete anytime</h3>
+              <p>
+                Download your data or delete your account from the app.
+                <a href="delete-account.html">How account deletion works</a>.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <div class="container">
+          <header>
+            <p class="eyebrow">FAQ</p>
+            <h2 id="faq-title">Questions, answered</h2>
+          </header>
+          <div data-faq>
+            <details>
+              <summary>How does the Google connection work?</summary>
+              <p>
+                In the app you tap Connect Google and sign in on Google's own
+                screen. You allow access to manage your Business Profile, then
+                choose your business. You can disconnect in the app or remove
+                access from your Google Account.
+              </p>
+            </details>
+            <details>
+              <summary>Will posts go live without my approval?</summary>
+              <p>
+                No. Every AI post is a draft until you approve it. You choose to
+                publish now or schedule a date and time.
+              </p>
+            </details>
+            <details>
+              <summary>Which platforms are supported?</summary>
+              <p>
+                Google Business Profile, Facebook Pages and Instagram business
+                accounts. Facebook and Instagram are optional and connected
+                separately.
+              </p>
+            </details>
+            <details>
+              <summary>Do I need a Google Business Profile?</summary>
+              <p>
+                Yes. You need a Google Business Profile that you own or manage,
+                so the app can publish posts and reply to reviews for it.
+              </p>
+            </details>
+            <details>
+              <summary>What happens to my data?</summary>
+              <p>
+                Your data is used only to run the app features you use. Read our
+                <a href="privacy-policy.html">Privacy Policy</a> for details,
+                and see <a href="delete-account.html">Delete Account</a> to
+                remove your data.
+              </p>
+            </details>
+            <details>
+              <summary>How much does it cost?</summary>
+              <p>
+                You can start on the Free plan. Paid plans start at ₹1,199 per
+                month. See <a href="#pricing">Pricing</a> for limits.
+              </p>
+            </details>
+            <details>
+              <summary>Is there an iPhone app?</summary>
+              <p>Not yet. Business Prachar AI is built for Android phones.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="download" aria-labelledby="cta-title">
+        <div class="container">
+          <h2 id="cta-title">Start growing on Google today</h2>
+          <p>
+            The Android app is coming soon to Google Play. Contact us for early
+            access.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#download" data-play-link>
+              <svg aria-hidden="true"><use href="#i-play" /></svg>
+              <span>Coming soon on Google Play</span>
+            </a>
+            <a
+              class="btn btn-outline"
+              href="mailto:businessprachar.ai@gmail.com?subject=Early%20access%20to%20Business%20Prachar%20AI"
+              >Request early access</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container">
+        <div>
+          <a class="brand" href="#top">
+            <img src="assets/logo-192.webp" width="40" height="40" alt="" />
+            <span>Business Prachar AI</span>
+          </a>
+          <p>AI posts, review replies and local SEO for small businesses.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Product</h2>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#social-media">Social Media</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Legal">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li>
+              <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+            </li>
+            <li><a href="delete-account.html">Delete Account</a></li>
+          </ul>
+        </nav>
+        <address>
+          <h2>Contact</h2>
+          <a href="mailto:businessprachar.ai@gmail.com"
+            ><svg aria-hidden="true"><use href="#i-mail" /></svg
+            >businessprachar.ai@gmail.com</a
+          >
+          <p>First Floor, G-69, Sector 63, Noida, Uttar Pradesh 201301</p>
+        </address>
+      </div>
+      <p class="copyright">
+        © <span data-year>2026</span> Business Prachar AI. All rights reserved.
+      </p>
+    </footer>
+
+    <dialog
+      class="lightbox"
+      aria-label="Screenshot viewer"
+      data-lightbox-dialog
+    >
+      <button type="button" aria-label="Close" data-lightbox-close>
+        <svg aria-hidden="true"><use href="#i-close" /></svg>
+      </button>
+      <button type="button" aria-label="Previous screenshot" data-lightbox-prev>
+        <svg aria-hidden="true"><use href="#i-left" /></svg>
+      </button>
+      <figure>
+        <img src="" alt="" />
+        <figcaption></figcaption>
+      </figure>
+      <button type="button" aria-label="Next screenshot" data-lightbox-next>
+        <svg aria-hidden="true"><use href="#i-right" /></svg>
+      </button>
+    </dialog>
+  </body>
+</html>
