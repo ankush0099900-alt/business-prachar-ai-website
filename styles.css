@@ -336,10 +336,11 @@ main section > .container > header p:not(.eyebrow) { margin-top: 16px; font-size
 
 @media (max-width: 768px) {
 .grid { grid-template-columns: 1fr; }
+.grid > article { padding: 20px; }
+.steps li { padding: 20px; }
+.hero h1 { max-width: 500px; }
+.site-header .btn-outline { min-height: 40px; padding: 10px 10px; }
 
-.grid > article{ padding: 20px;}
-.steps li{ padding: 20px;}
-.hero h1{ max-width: 500px;}
 }
 
 
