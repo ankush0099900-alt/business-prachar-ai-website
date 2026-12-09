@@ -18,14 +18,14 @@
       property="og:description"
       content="AI posts, review replies, keywords and local rank tracking for your Google Business Profile, in one Android app."
     />
-    <meta property="og:image" content="assets/logo.png" />
+    <meta property="og:image" content="assets/images/logo.png" />
     <link
       rel="icon"
-      href="assets/favicon-32.png"
+      href="assets/images/favicon-32.png"
       sizes="32x32"
       type="image/png"
     />
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
     <link
       rel="preload"
       href="assets/fonts/poppins-400.woff2"
@@ -40,8 +40,8 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="assets/js/app.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -170,17 +170,10 @@
     <header class="site-header">
       <div class="container">
         <a class="brand" href="#top" aria-label="Business Prachar AI home">
-          <img src="assets/logo-192.webp" width="40" height="40" alt="" />
+          <img src="assets/images/logo-192.webp" width="40" height="40" alt="" />
           <span>Business Prachar AI</span>
         </a>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-nav"
-          aria-label="Open menu"
-          data-menu-toggle
-        >
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-menu-toggle>
           <svg aria-hidden="true"><use href="#i-menu" /></svg>
         </button>
         <nav id="site-nav" aria-label="Main">
@@ -199,9 +192,9 @@
     </header>
 
     <main id="main">
-      <section class="hero" id="top">
+      <section class="hero-section" id="top">
         <div class="container">
-          <div>
+          <div class="top">
             <p class="eyebrow">For local businesses in India</p>
             <h1>Grow your business on Google with AI</h1>
             <p>
@@ -230,20 +223,13 @@
             </ul>
           </div>
           <figure class="phone">
-            <img
-              src="assets/screenshots/home-dashboard.jpg"
-              width="1080"
-              height="2400"
-              fetchpriority="high"
-              alt="Business Prachar AI home screen with the visibility score and Google views, leads and calls"
-            />
-          </figure>
+           <img src="assets/images/screenshots/home-dashboard.jpg"width="1080"height="2400"fetchpriority="high"alt="Business Prachar AI home screen with the visibility score and Google views, leads and calls"/ > </figure >
         </div>
       </section>
 
-      <section class="problems" aria-labelledby="problems-title">
+      <section class="problems-section" aria-labelledby="problems-title">
         <div class="container">
-          <header>
+          <div class="top">
             <h2 id="problems-title">
               Running a shop leaves little time for Google
             </h2>
@@ -251,50 +237,50 @@
               Business Prachar AI takes care of the daily online work, so you
               can focus on customers.
             </p>
-          </header>
-          <div class="grid">
-            <article>
+          </div>
+          <div class="problems-grid">
+            <div class="card">
               <h3>No time to post regularly</h3>
               <p>
                 Upload one photo. AI writes the caption, keywords and hashtags,
                 and places your photo in a ready template.
               </p>
-            </article>
-            <article>
+            </div>
+            <div class="card">
               <h3>Reviews wait days for a reply</h3>
               <p>
                 Get a polite reply draft for each Google review in seconds. Edit
                 it if you like, then post.
               </p>
-            </article>
-            <article>
+            </div>
+            <div class="card">
               <h3>Not sure what customers search for</h3>
               <p>
                 See keyword ideas for your business and city, and the real
                 search terms that brought people to you.
               </p>
-            </article>
-            <article>
+            </div>
+            <div class="card">
               <h3>No idea where you rank nearby</h3>
               <p>
                 Check your position in Google results at points around your
                 location, for the keywords you choose.
               </p>
-            </article>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="features" id="features" aria-labelledby="features-title">
+      <section class="features-section" id="features" aria-labelledby="features-title">
         <div class="container">
-          <header>
+          <div class="top">
             <p class="eyebrow">Features</p>
             <h2 id="features-title">
               Everything your Google profile needs, in one app
             </h2>
-          </header>
-          <div class="grid">
-            <article>
+          </div>
+          <div class="features-grid">
+            <div class="features-card">
               <svg aria-hidden="true"><use href="#i-spark" /></svg>
               <h3>AI Posts</h3>
               <p>
@@ -302,62 +288,62 @@
                 poster. Captions, keywords and hashtags are written in English
                 for you.
               </p>
-            </article>
-            <article>
+            </div>
+            <div class="features-card">
               <svg aria-hidden="true"><use href="#i-send" /></svg>
               <h3>Auto Publishing</h3>
               <p>
                 Publish now or schedule for later on Google Business Profile,
                 Facebook and Instagram. A calendar shows every planned post.
               </p>
-            </article>
-            <article>
+            </div>
+            <div class="features-card">
               <svg aria-hidden="true"><use href="#i-chat" /></svg>
               <h3>AI Review Replies</h3>
               <p>
                 Load your Google reviews and get a reply draft with your own
                 signature. You check it before it is posted.
               </p>
-            </article>
-            <article>
+            </div>
+            <div class="features-card">
               <svg aria-hidden="true"><use href="#i-key" /></svg>
               <h3>SEO Keywords</h3>
               <p>
                 Keyword ideas for your category and area, plus the Google search
                 terms customers used to find your profile.
               </p>
-            </article>
-            <article>
+            </div>
+            <div class="features-card">
               <svg aria-hidden="true"><use href="#i-pin" /></svg>
               <h3>Local Rank Tracking</h3>
               <p>
                 See where you appear in Google results on a 3×3 or 5×5 map grid
                 around your business.
               </p>
-            </article>
-            <article>
+            </div>
+            <div class="features-card">
               <svg aria-hidden="true"><use href="#i-store" /></svg>
               <h3>Google Business Profile Management</h3>
               <p>
                 Edit your description (with an AI rewrite), opening hours,
                 highlights and links, photos, cover photo and food menu.
               </p>
-            </article>
-            <article>
+            </div>
+            <div class="features-card">
               <svg aria-hidden="true"><use href="#i-chart" /></svg>
               <h3>Reports</h3>
               <p>
                 Views on Google Search and Maps, calls, website clicks and
                 direction requests, with a log of AI review replies.
               </p>
-            </article>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="social" id="social-media" aria-labelledby="social-title">
+      <section class="social-section" id="social-media" aria-labelledby="social-title">
         <div class="container">
-          <header>
+          <div class="top">
             <p class="eyebrow">Social media</p>
             <h2 id="social-title">
               Post to Google, Facebook and Instagram together
@@ -366,7 +352,7 @@
               Connect your Facebook Page and Instagram account once. Then every
               AI post can go to all three, now or on a schedule.
             </p>
-          </header>
+          </div>
           <div>
             <ul>
               <li>
@@ -423,7 +409,7 @@
             <div>
               <figure class="phone">
                 <img
-                  src="assets/screenshots/social-connect.jpg"
+                  src="assets/images/screenshots/social-connect.jpg"
                   width="1080"
                   height="2400"
                   loading="lazy"
@@ -432,7 +418,7 @@
               </figure>
               <figure class="phone">
                 <img
-                  src="assets/screenshots/post-calendar.jpg"
+                  src="assets/images/screenshots/post-calendar.jpg"
                   width="1080"
                   height="2400"
                   loading="lazy"
@@ -446,12 +432,12 @@
 
       <section class="steps" id="how-it-works" aria-labelledby="steps-title">
         <div class="container">
-          <header>
+          <div class="top">
             <p class="eyebrow">How it works</p>
             <h2 id="steps-title">
               From photo to published post in three steps
             </h2>
-          </header>
+          </div>
           <ol>
             <li>
               <h3>Connect your Google profile</h3>
@@ -461,7 +447,7 @@
               </p>
               <figure class="phone">
                 <img
-                  src="assets/screenshots/connect-google.jpg"
+                  src="assets/images/screenshots/connect-google.jpg"
                   width="1080"
                   height="2400"
                   loading="lazy"
@@ -477,7 +463,7 @@
               </p>
               <figure class="phone">
                 <img
-                  src="assets/screenshots/create-post.jpg"
+                  src="assets/images/screenshots/create-post.jpg"
                   width="1080"
                   height="2400"
                   loading="lazy"
@@ -493,7 +479,7 @@
               </p>
               <figure class="phone">
                 <img
-                  src="assets/screenshots/approve-post.jpg"
+                  src="assets/images/screenshots/approve-post.jpg"
                   width="1080"
                   height="2400"
                   loading="lazy"
@@ -505,26 +491,56 @@
         </div>
       </section>
 
-      <section class="screens" id="screenshots" aria-labelledby="screens-title">
+      <section class="screens-section" id="screenshots" aria-labelledby="screens-title">
         <div class="container">
-          <header>
+          <div class="top">
             <p class="eyebrow">App screenshots</p>
             <h2 id="screens-title">See the app</h2>
-            <p>Swipe to browse. Tap the middle screen to view it larger.</p>
-          </header>
-          <div
-            class="slider"
-            role="region"
-            aria-roledescription="carousel"
-            aria-label="App screenshots"
-            data-slider
-          >
-            <ul data-slider-track>
-              <li>
+            <p>Pick a feature or swipe below. Tap the middle screen to view it larger.</p>
+          </div>
+          <div class="screens-gallery">
+            <swiper-container
+              class="mySwiper2"
+              space-between="10"
+              slides-per-view="auto"
+              center-insufficient-slides="true"
+              free-mode="true"
+              watch-slides-progress="true"
+            >
+              <swiper-slide>
+                <div class="thumb-pill">Dashboard</div>
+              </swiper-slide>
+              <swiper-slide>
+                <div class="thumb-pill">AI Posts</div>
+              </swiper-slide>
+              <swiper-slide>
+                <div class="thumb-pill">Reviews</div>
+              </swiper-slide>
+              <swiper-slide>
+                <div class="thumb-pill">SEO Keywords</div>
+              </swiper-slide>
+              <swiper-slide>
+                <div class="thumb-pill">Reports</div>
+              </swiper-slide>
+            </swiper-container>
+
+            <swiper-container
+              style="--swiper-navigation-color: var(--color-primary); --swiper-pagination-color: var(--color-blue)"
+              class="mySwiper"
+              thumbs-swiper=".mySwiper2"
+              loop="true"
+              centered-slides="true"
+              slides-per-view="1.8"
+              breakpoints='{"480":{"slidesPerView":3}}'
+              space-between="12"
+              navigation="true"
+              slide-to-clicked-slide="true"
+            >
+              <swiper-slide>
                 <button type="button" data-lightbox>
                   <figure class="phone">
                     <img
-                      src="assets/screenshots/home-dashboard.jpg"
+                      src="assets/images/screenshots/home-dashboard.jpg"
                       width="1080"
                       height="2400"
                       loading="lazy"
@@ -533,12 +549,12 @@
                   </figure>
                 </button>
                 <h3>Home Dashboard</h3>
-              </li>
-              <li>
+              </swiper-slide>
+              <swiper-slide>
                 <button type="button" data-lightbox>
                   <figure class="phone">
                     <img
-                      src="assets/screenshots/template-library.jpg"
+                      src="assets/images/screenshots/template-library.jpg"
                       width="1080"
                       height="2400"
                       loading="lazy"
@@ -547,12 +563,12 @@
                   </figure>
                 </button>
                 <h3>AI Posts</h3>
-              </li>
-              <li>
+              </swiper-slide>
+              <swiper-slide>
                 <button type="button" data-lightbox>
                   <figure class="phone">
                     <img
-                      src="assets/screenshots/reviews.jpg"
+                      src="assets/images/screenshots/reviews.jpg"
                       width="1080"
                       height="2400"
                       loading="lazy"
@@ -561,12 +577,12 @@
                   </figure>
                 </button>
                 <h3>Reviews</h3>
-              </li>
-              <li>
+              </swiper-slide>
+              <swiper-slide>
                 <button type="button" data-lightbox>
                   <figure class="phone">
                     <img
-                      src="assets/screenshots/seo-keywords.jpg"
+                      src="assets/images/screenshots/seo-keywords.jpg"
                       width="1080"
                       height="2400"
                       loading="lazy"
@@ -575,12 +591,12 @@
                   </figure>
                 </button>
                 <h3>SEO Keywords</h3>
-              </li>
-              <li>
+              </swiper-slide>
+              <swiper-slide>
                 <button type="button" data-lightbox>
                   <figure class="phone">
                     <img
-                      src="assets/screenshots/reports.jpg"
+                      src="assets/images/screenshots/reports.jpg"
                       width="1080"
                       height="2400"
                       loading="lazy"
@@ -589,75 +605,114 @@
                   </figure>
                 </button>
                 <h3>Reports</h3>
-              </li>
-            </ul>
-            <div class="slider-controls">
-              <button
-                type="button"
-                aria-label="Previous screen"
-                data-slider-prev
-              >
-                <svg aria-hidden="true"><use href="#i-left" /></svg>
-              </button>
-              <div
-                role="group"
-                aria-label="Choose a screen"
-                data-slider-dots
-              ></div>
-              <button type="button" aria-label="Next screen" data-slider-next>
-                <svg aria-hidden="true"><use href="#i-right" /></svg>
-              </button>
-            </div>
+              </swiper-slide>
+            </swiper-container>
           </div>
         </div>
       </section>
 
-      <section class="audience" aria-labelledby="audience-title">
+      <section class="audience-section" aria-labelledby="audience-title">
         <div class="container">
-          <header>
+          <div class="top">
             <p class="eyebrow">Who it is for</p>
             <h2 id="audience-title">
               Built for local businesses with a Google profile
             </h2>
-          </header>
-          <div data-marquee>
-            <ul>
-              <li>
-                <svg aria-hidden="true"><use href="#i-plate" /></svg>Restaurants
-              </li>
-              <li>
-                <svg aria-hidden="true"><use href="#i-cup" /></svg>Cafes
-              </li>
-              <li>
-                <svg aria-hidden="true"><use href="#i-scissors" /></svg>Salons
-              </li>
-              <li>
-                <svg aria-hidden="true"><use href="#i-health" /></svg>Clinics
-              </li>
-              <li>
-                <svg aria-hidden="true"><use href="#i-bag" /></svg>Retail Shops
-              </li>
-              <li>
-                <svg aria-hidden="true"><use href="#i-gym" /></svg>Gyms
-              </li>
-              <li>
-                <svg aria-hidden="true"><use href="#i-book" /></svg>Coaching
-                Institutes
-              </li>
-            </ul>
           </div>
+          <swiper-container
+            class="audience-marquee"
+            loop="true"
+            slides-per-view="auto"
+            space-between="16"
+            speed="4500"
+            autoplay-delay="0"
+            autoplay-disable-on-interaction="false"
+            autoplay-pause-on-mouse-enter="true"
+            allow-touch-move="false"
+          >
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-plate" /></svg>Restaurants
+              </div>
+            </swiper-slide>
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-cup" /></svg>Cafes
+              </div>
+            </swiper-slide>
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-scissors" /></svg>Salons
+              </div>
+            </swiper-slide>
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-health" /></svg>Clinics
+              </div>
+            </swiper-slide>
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-bag" /></svg>Retail Shops
+              </div>
+            </swiper-slide>
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-gym" /></svg>Gyms
+              </div>
+            </swiper-slide>
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-book" /></svg>Coaching Institutes
+              </div>
+            </swiper-slide>
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-plate" /></svg>Restaurants
+              </div>
+            </swiper-slide>
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-cup" /></svg>Cafes
+              </div>
+            </swiper-slide>
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-scissors" /></svg>Salons
+              </div>
+            </swiper-slide>
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-health" /></svg>Clinics
+              </div>
+            </swiper-slide>
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-bag" /></svg>Retail Shops
+              </div>
+            </swiper-slide>
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-gym" /></svg>Gyms
+              </div>
+            </swiper-slide>
+            <swiper-slide>
+              <div class="audience-pill">
+                <svg aria-hidden="true"><use href="#i-book" /></svg>Coaching Institutes
+              </div>
+            </swiper-slide>
+          </swiper-container>
         </div>
       </section>
 
-      <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+      <section class="pricing-section" id="pricing" aria-labelledby="pricing-title">
         <div class="container">
-          <header>
+          <div class="top">
             <p class="eyebrow">Pricing</p>
             <h2 id="pricing-title">Start free, upgrade when you grow</h2>
             <p>
               Prices in Indian Rupees. Yearly plans: pay for 10 months, get 12.
             </p>
-          </header>
+          </div>
           <div class="grid">
             <article>
               <h3>Free</h3>
@@ -727,7 +782,7 @@
         </div>
       </section>
 
-      <section class="trust" aria-labelledby="trust-title">
+      <section class="trust-section" aria-labelledby="trust-title">
         <div class="container">
           <header>
             <p class="eyebrow">Trust and security</p>
@@ -833,7 +888,7 @@
         </div>
       </section>
 
-      <section class="cta" id="download" aria-labelledby="cta-title">
+      <section class="cta-section" id="download" aria-labelledby="cta-title">
         <div class="container">
           <h2 id="cta-title">Start growing on Google today</h2>
           <p>
@@ -859,7 +914,7 @@
       <div class="container">
         <div>
           <a class="brand" href="#top">
-            <img src="assets/logo-192.webp" width="40" height="40" alt="" />
+            <img src="assets/images/logo-192.webp" width="40" height="40" alt="" />
             <span>Business Prachar AI</span>
           </a>
           <p>AI posts, review replies and local SEO for small businesses.</p>
@@ -917,5 +972,6 @@
         <svg aria-hidden="true"><use href="#i-right" /></svg>
       </button>
     </dialog>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-element-bundle.min.js"></script>
   </body>
 </html>
