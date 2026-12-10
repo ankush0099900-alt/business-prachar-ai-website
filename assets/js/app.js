@@ -1,6 +1,8 @@
 /* Business Prachar AI website: small, dependency-free helpers.
    Every feature checks that its elements exist, so the same file works on all pages. */
 /** Edit here when the app is live on Google Play. Leave empty until then. */
+
+
 const SITE = {
   playStoreUrl: '',
 };
